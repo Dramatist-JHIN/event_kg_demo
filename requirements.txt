@@ -1,0 +1,5 @@
+py2neo==2021.2.4
+openai==1.14.0
+python-dotenv==1.0.1
+# 若用文心一言，取消下面注释
+# erniebot==0.5.2
